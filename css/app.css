@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Spicy+Rice&display=swap');
+
+
+ body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    font-family: 'Montserrat', sans-serif;
+
+  }
+
+  main {
+    flex: 1 0 auto;
+  }
+
+  ul {
+  	list-style: none;
+  }
+
+  #jumbo{
+    box-shadow: none;
+  }
+
+  #title{
+    color: #ec407a;
+
+  }
+
+  #divider{
+    color: #ec407a;
+  }
+
+  #eslogan{
+    font-size: 2.7em;
+  }
+
+  #eslogan2{
+     font-size: 1.5em;
+  }
+
+.light{
+  color: #fce4ec;
+}
+
+
+ nav .header .navbar {
+  background-color: transparent !important;
+  color: black
+}
+
+#nav{
+  box-shadow: none;
+}
+
+
+.top-nav-collapse {
+    background-color: #ec407a;
+    
+}
+
+
+@media only screen and (max-width: 768px) {
+    .navbar {
+        background-color: #ec407a;
+        
+    }
+}
+
+  #contenedor{
+  display:flex;
+  margin: 0 auto;
+}
